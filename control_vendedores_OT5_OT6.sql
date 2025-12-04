@@ -1,0 +1,1 @@
+SELECT * FROM control_vendedores.vendedores_desligados;
